@@ -1,0 +1,104 @@
+  body {
+  background-color: #f2f3f7;
+  font-family: Arial, sans-serif;
+  color: #575f7d;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.card-white {
+  background-color: white;
+  padding: 40px;
+  margin: 20px 0;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+h1, h2 {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #575f7d;
+  font-size: 38px;
+}
+
+h2 {
+  color: #7ece90;
+  font-size: 28px;
+}
+
+p {
+  margin-bottom: 25px;
+}
+
+.img-circle {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.btn-blue {
+  background-color: #6b72e1;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.btn-blue:hover {
+  background-color: #4f57c9;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: #6b72e1;
+}
+
+a:hover {
+  color: #4f57c9;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+.list-inline i {
+  font-size: 35px;
+  color: #6b72e1;
+}
+
+.list-inline i:hover {
+  color: #4f57c9;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
